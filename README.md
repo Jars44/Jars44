@@ -3,7 +3,7 @@
 
 # Hey! I'm Fajar
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%7C+QA+%26+E2E+Automation;IoT+Engineer+%7C+Cybersecurity+Enthusiast;Building+Solutions+One+Commit+at+a+Time" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%7C+QA+%26+E2E+Automation;IoT+Engineer+%7C+Cybersecurity+Enthusiast;Building+Solutions+One+Commit+at+a+Time" alt="Typing SVG" />
 
 <em>Turning complex problems into elegant solutions through code and creativity</em>
 
