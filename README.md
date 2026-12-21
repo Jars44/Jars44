@@ -6,7 +6,7 @@
 
 </div>
 
-<h3 id="about" align="center"><picture><source media="(max-width: 551px), (min-width: 768px) and (max-width: 839px)" srcset="assets/h-about-m.svg"><img src="assets/h-about.svg" width="836" alt="About. $ cat about.ts"></picture></h3>
+<h3 id="about" align="center"><picture><source media="(max-width: 622px), (min-width: 768px) and (max-width: 910px)" srcset="assets/h-about-m.svg"><img src="assets/h-about.svg" width="836" alt="About. $ cat about.ts"></picture></h3>
 
 <div align="center">
 
@@ -14,7 +14,7 @@
 
 </div>
 
-<h3 id="stack" align="center"><picture><source media="(max-width: 551px), (min-width: 768px) and (max-width: 839px)" srcset="assets/h-stack-m.svg"><img src="assets/h-stack.svg" width="836" alt="Stack. $ ls ~/stack"></picture></h3>
+<h3 id="stack" align="center"><picture><source media="(max-width: 622px), (min-width: 768px) and (max-width: 910px)" srcset="assets/h-stack-m.svg"><img src="assets/h-stack.svg" width="836" alt="Stack. $ ls ~/stack"></picture></h3>
 
 <div align="center">
 
@@ -28,7 +28,7 @@
 
 </div>
 
-<h3 id="projects" align="center"><picture><source media="(max-width: 551px), (min-width: 768px) and (max-width: 839px)" srcset="assets/h-projects-m.svg"><img src="assets/h-projects.svg" width="836" alt="Projects. $ ls ~/projects"></picture></h3>
+<h3 id="projects" align="center"><picture><source media="(max-width: 622px), (min-width: 768px) and (max-width: 910px)" srcset="assets/h-projects-m.svg"><img src="assets/h-projects.svg" width="836" alt="Projects. $ ls ~/projects"></picture></h3>
 
 <div align="center">
 
@@ -40,7 +40,7 @@
 
 </div>
 
-<h3 id="activity" align="center"><picture><source media="(max-width: 551px), (min-width: 768px) and (max-width: 839px)" srcset="assets/h-activity-m.svg"><img src="assets/h-activity.svg" width="836" alt="Activity. $ git log --graph"></picture></h3>
+<h3 id="activity" align="center"><picture><source media="(max-width: 622px), (min-width: 768px) and (max-width: 910px)" srcset="assets/h-activity-m.svg"><img src="assets/h-activity.svg" width="836" alt="Activity. $ git log --graph"></picture></h3>
 
 <div align="center">
 
@@ -59,7 +59,7 @@
 
 </div>
 
-<h3 id="contact" align="center"><picture><source media="(max-width: 551px), (min-width: 768px) and (max-width: 839px)" srcset="assets/h-contact-m.svg"><img src="assets/h-contact.svg" width="836" alt="Contact. $ mail fajar"></picture></h3>
+<h3 id="contact" align="center"><picture><source media="(max-width: 622px), (min-width: 768px) and (max-width: 910px)" srcset="assets/h-contact-m.svg"><img src="assets/h-contact.svg" width="836" alt="Contact. $ mail fajar"></picture></h3>
 
 <p align="center">Open to interesting projects and tech discussions. Instagram or Discord is the best way to reach me, and you can email too.</p>
 
